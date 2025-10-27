@@ -1,0 +1,210 @@
+Free Memory: 10419617792 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10418946048 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10412646400 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10411790336 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10410938368 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10415808512 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10416287744 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10422747136 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10423099392 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10420785152 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10420789248 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10425266176 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10424987648 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10426314752 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10424029184 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10403274752 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10401714176 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10399879168 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10399522816 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10409844736 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10410094592 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10409934848 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10409635840 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10408468480 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10409746432 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10411872256 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10580336640 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10577391616 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10577948672 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10578235392 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10577846272 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10574925824 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10573750272 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10573819904 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10573615104 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10573135872 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10572697600 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10577678336 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10574520320 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10576584704 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10575736832 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10575589376 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10568949760 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569269248 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569723904 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569265152 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569850880 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569871360 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10572423168 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10618724352 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10618519552 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10632257536 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10628747264 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10621739008 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10618671104 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10619305984 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10619650048 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10606329856 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10610647040 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10611322880 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10612355072 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10612649984 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10623705088 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10629419008 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10598866944 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10578149376 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10571022336 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10567012352 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10567987200 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10582679552 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10575405056 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10564231168 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10559893504 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10559459328 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10571927552 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569101312 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10577678336 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10575020032 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10584997888 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10592133120 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10592583680 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10591223808 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10592821248 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10612756480 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10593910784 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587480064 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10596872192 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10598281216 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10596343808 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10595246080 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10595938304 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10592149504 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10602725376 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10611077120 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586738688 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10589540352 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586255360 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10576105472 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569764864 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10571481088 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10566066176 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10567168000 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10558906368 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10556370944 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10554994688 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10554572800 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10552336384 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10552791040 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10555174912 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10567503872 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10567421952 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10568327168 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569056256 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569216000 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10571026432 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10570809344 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10570399744 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586005504 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10591326208 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10599849984 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10596810752 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10575007744 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10570932224 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10570919936 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10570002432 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10570092544 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10543804416 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10538725376 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10535366656 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10548334592 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10565734400 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10577461248 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10579668992 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10580496384 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10582945792 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588143616 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587426816 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10585432064 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587656192 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588217344 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586894336 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587529216 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587361280 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10583572480 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10581999616 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10580738048 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10579963904 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10579845120 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10583351296 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10582978560 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10582351872 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10589302784 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588676096 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588524544 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588299264 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10589155328 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588983296 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10590482432 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587783168 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587979776 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586640384 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586755072 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586566656 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587336704 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586828800 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587316224 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10585808896 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10585726976 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10585387008 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10583982080 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586415104 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586497024 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588401664 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10588016640 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587549696 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587475968 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586791936 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586394624 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586259456 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10587308032 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586497024 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10586734592 bytes | Total Memory: 21246033920 bytes
+Free Memory: 10569900032 bytes | Total Memory: 21246033920 bytes
+Program exited cleanly.
+Free Memory: 11002023936 bytes | Uptime: 470683.718 seconds
+Free Memory: 11006705664 bytes | Uptime: 470685.718 seconds
+Free Memory: 11006545920 bytes | Uptime: 470687.734 seconds
+Free Memory: 11007438848 bytes | Uptime: 470689.75 seconds
+Free Memory: 11006033920 bytes | Uptime: 470691.765 seconds
+Free Memory: 11009609728 bytes | Uptime: 470693.781 seconds
+Free Memory: 11015110656 bytes | Uptime: 470695.781 seconds
+Free Memory: 11023630336 bytes | Uptime: 470697.796 seconds
+Free Memory: 11022708736 bytes | Uptime: 470699.796 seconds
+Free Memory: 11020881920 bytes | Uptime: 470701.812 seconds
+Free Memory: 11017969664 bytes | Uptime: 470703.828 seconds
+Free Memory: 11000369152 bytes | Uptime: 470705.843 seconds
+Program exited cleanly.
+Free Memory: 10571694080 bytes | Uptime: 720986 seconds
+Free Memory: 10583654400 bytes | Uptime: 720988.015 seconds
+Free Memory: 10584621056 bytes | Uptime: 720990.015 seconds
+Free Memory: 10584207360 bytes | Uptime: 720992.015 seconds
+Free Memory: 10583879680 bytes | Uptime: 720994.031 seconds
+Free Memory: 10591674368 bytes | Uptime: 720996.031 seconds
+Free Memory: 10596904960 bytes | Uptime: 720998.031 seconds
+Free Memory: 10596216832 bytes | Uptime: 721000.046 seconds
+Free Memory: 10577235968 bytes | Uptime: 721002.062 seconds
+Free Memory: 10571169792 bytes | Uptime: 721004.078 seconds
+Free Memory: 10573709312 bytes | Uptime: 721006.078 seconds
+Free Memory: 10571243520 bytes | Uptime: 721008.093 seconds
+Program exited cleanly.
